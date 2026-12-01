@@ -34,4 +34,26 @@ fun main() {
 ```
 ![Задание 2](screenshots/Массив2.png)
 
-### Задание 3.
+### Задание 3. Сумма цифр · while
+
+```kotlin
+fun digitSum(n: Int): Int {
+    var x = Math.abs(n)
+    var sum = 0
+
+    while (x > 0) {
+        sum += x % 10
+        x /= 10
+    }
+
+    return sum
+}
+
+fun main() {
+    println(digitSum(12345))
+    println(digitSum(-9001))
+    println(digitSum(0))
+}
+```
+
+![3](screenshots/Массив3.png)
