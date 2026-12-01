@@ -76,7 +76,7 @@ fun isPrime(n: Int): Boolean {
 }
 
 fun main() {
-    val numbers = listOf(1, 2, 17, 18, 97, 100, 13)
+    val numbers = listOf(1, 2, 17, 18, 97)
 
     for (n in numbers) {
         println("$n -> ${isPrime(n)}")
