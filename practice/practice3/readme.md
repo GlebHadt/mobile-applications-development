@@ -12,3 +12,4 @@ fun main() {
     println(nums.contentToString())
 }
 ```
+![Задание 1](screenshots/Массив1.png)
