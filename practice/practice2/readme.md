@@ -86,5 +86,5 @@ fun main() {
 }
 ```
 
-![3](screenshots/Массив3.png)
+![3](screenshots/3.png)
 
