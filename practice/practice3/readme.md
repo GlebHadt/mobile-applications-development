@@ -1,7 +1,7 @@
 # Практическая работа
-## Тема: Kotlin: массивы
+## Тема: Kotlin: функции и циклы
 
-### Задание 1. Создать и напечатать массив · создание + contentToString
+### Задание 1. Функции-калькуляторы · базовые функции
 
 ```kotlin
 fun main() {
@@ -12,7 +12,7 @@ fun main() {
     println(nums.contentToString())
 }
 ```
-![Задание 1](screenshots/Массив1.png)
+![1](screenshots/task1.png)
 
 ### Задание 2. Чётные числа · for + continue
 
@@ -29,7 +29,7 @@ fun main() {
     }
 }
 ```
-
+![2](screenshots/task2.png)
 
 
 
@@ -55,7 +55,7 @@ fun main() {
     println(digitSum(0))     // 0
 }
 ```
-
+![1](screenshots/task3.png)
 
 ### Задание 4. Простое число · while + break/ранний return
 
@@ -84,6 +84,8 @@ fun main() {
 }
 ```
 
+![4](screenshots/task4.png)
+
 ### Задание 5. Аргументы по умолчанию и именованные · функции
 
 ```kotlin
@@ -102,6 +104,8 @@ fun main() {
     println(formatPrice(1999.0, currency = "€", decimals = 1))
 }
 ```
+
+![5](screenshots/task5.png)
 
 ### Задание 6. Vararg-сумма · vararg
 
@@ -124,6 +128,8 @@ fun main() {
 }
 ```
 
+![6](screenshots/task6.png)
+
 ### Задание 7. Метки · вложенные циклы
 
 ```kotlin
@@ -138,6 +144,8 @@ fun main() {
     }
 }
 ```
+![7](screenshots/task7.png)
+
 ### Задание 8. Несколько возвращаемых значений · Pair + деструктуризация
 
 ```kotlin
@@ -161,3 +169,4 @@ fun main() {
 }
 ```
 
+![8](screenshots/task8.png)
