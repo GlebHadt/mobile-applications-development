@@ -3,7 +3,7 @@
 
 ### Задание 1. Создать и напечатать массив · создание + contentToString
 
-```
+```kotlin
 fun main() {
     val nums = intArrayOf(10, 20, 30, 40, 50)
 
@@ -32,6 +32,6 @@ fun main() {
     }
 }
 ```
-
+![Задание 2](screenshots/Массив2.png)
 
 ### Задание 3.
