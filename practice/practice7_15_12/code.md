@@ -79,6 +79,27 @@ fun main() {
 ### Задание 13.
 
 ```kotlin
+interface A {
+    fun hello(): String {
+        return "Привет из A"
+    }
+}
 
+interface B {
+    fun hello(): String {
+        return "Привет из B"
+    }
+}
+
+class C : A, B {
+
+    override fun hello(): String {
+        return super<A>.hello() + " + " + super<B>.hello()
+    }
+}
+
+fun main() {
+    println(C().hello())
+}
 ```
 ![3](screenshots/task3.png)
