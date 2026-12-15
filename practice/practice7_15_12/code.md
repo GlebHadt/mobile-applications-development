@@ -4,7 +4,7 @@
 ## Тема: Kotlin: ООП
 ## Занятие 2. Интерфейсы, sealed-классы, делегирование, вложенные/внутренние классы, generics (обзорно)
 
-### Задание 11.
+### Задание 11. Интерфейсы Shape + Named · интерфейсы
 
 ```kotlin
 interface Shape {
@@ -39,7 +39,7 @@ fun main() {
 ```
 ![1](screenshots/task1.png)
 
-### Задание 12.
+### Задание 12. sealed class — статус заказа
 
 ```kotlin
 sealed class OrderStatus {
@@ -76,7 +76,7 @@ fun main() {
 ```
 ![2](screenshots/task2.png)
 
-### Задание 13.
+### Задание 13. Конфликт default-методов · super<A> 
 
 ```kotlin
 interface A {
