@@ -31,14 +31,49 @@ fun main() {
 ### Задание 3. Замыкание-счётчик
 
 ```kotlin
+fun makeAccumulator(start: Int): (Int) -> Int {
+    var sum = start
 
+    return { value ->
+        sum += value
+        sum
+    }
+}
+
+fun main() {
+    val acc = makeAccumulator(10)
+
+    println(acc(5))   // 15
+    println(acc(3))   // 18
+    println(acc(10))  // 28
+}
 ```
 ![3](screenshots/task3.png)
 
-### Задание 4.
+### Задание 4. Лямбда с получателем
 
 ```kotlin
+class Person {
+    var name: String = ""
+    var age: Int = 0
 
+    override fun toString() = "Person(name=$name, age=$age)"
+}
+
+fun configurePerson(block: Person.() -> Unit): Person {
+    val person = Person()
+    person.block()
+    return person
+}
+
+fun main() {
+    val p = configurePerson {
+        name = "Ivan"
+        age = 25
+    }
+
+    println(p) // Person(name=Ivan, age=25)
+}
 ```
 ![4](screenshots/task4.png)
 
