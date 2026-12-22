@@ -94,27 +94,3 @@ fun main() {
 ```
 ![5](screenshots/task5.png)
 
-### Задание 6.
-
-```kotlin
-
-```
-
-![6](screenshots/task6.png)
-
-### Задание 7.
-
-```kotlin
-
-```
-
-![7](screenshots/task7.png)
-
-### Задание 8.
-
-```kotlin
-
-```
-
-![8](screenshots/task8.png)
-
