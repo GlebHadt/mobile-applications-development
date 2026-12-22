@@ -80,9 +80,76 @@ fun main() {
 ### Задание 5.
 
 ```kotlin
+fun main() {
+    val nums = listOf(1, 2, 3, 4, 5, 6)
 
+    // 1. map — преобразование каждого элемента
+    println("map:")
+    println(nums.map { it * it }) // [1, 4, 9, 16, 25, 36]
+
+    // 2. filter — фильтрация элементов
+    println("\nfilter:")
+    println(nums.filter { it % 2 == 0 }) // [2, 4, 6]
+
+    // 3. flatMap — объединение списков
+    println("\nflatMap:")
+    println(listOf(listOf(1, 2), listOf(3, 4)).flatMap { it })
+    // [1, 2, 3, 4]
+
+    // 4. forEach — перебор элементов
+    println("\nforEach:")
+    nums.forEach { print("$it ") }
+    println()
+
+    // 5. any / all / none — проверка условий
+    println("\nany / all / none:")
+    println(nums.any { it > 5 })   // true
+    println(nums.all { it > 0 })   // true
+    println(nums.none { it > 10 }) // true
+
+    // 6. find / firstOrNull — поиск элемента
+    println("\nfind / firstOrNull:")
+    println(nums.find { it % 2 == 0 }) // 2
+    println(nums.firstOrNull { it > 100 }) // null
+
+    // 7. count — подсчёт элементов
+    println("\ncount:")
+    println(nums.count { it % 2 == 0 }) // 3
+
+    // 8. reduce — накопление без начального значения
+    println("\nreduce:")
+    println(nums.reduce { acc, n -> acc + n }) // 21
+
+    // 9. fold — накопление с начальным значением
+    println("\nfold:")
+    println(nums.fold(100) { acc, n -> acc + n }) // 121
+
+    // 10. groupBy — группировка элементов
+    println("\ngroupBy:")
+    println(nums.groupBy { it % 2 })
+    // {1=[1, 3, 5], 0=[2, 4, 6]}
+
+    // 11. sortedBy — сортировка по длине строки
+    println("\nsortedBy:")
+    println(listOf("apple", "kiwi", "banana").sortedBy { it.length })
+    // [kiwi, apple, banana]
+
+    // 12. associate — создание Map
+    println("\nassociate:")
+    println(nums.associate { it to it * it })
+    // {1=1, 2=4, 3=9, 4=16, 5=25, 6=36}
+
+    // 13. takeWhile / dropWhile
+    println("\ntakeWhile / dropWhile:")
+    println(nums.takeWhile { it < 4 }) // [1, 2, 3]
+    println(nums.dropWhile { it < 4 }) // [4, 5, 6]
+}
 ```
-![5](screenshots/task5.png)
+![5](screenshots/task5-1.png)
+![56](screenshots/task5-2.png)
+![57](screenshots/task5-3.png)
+![58](screenshots/task5-4.png)
+![59](screenshots/task5-5.png)
 
 ### Задание 6.
 
