@@ -80,7 +80,17 @@ fun main() {
 ### Задание 5.
 
 ```kotlin
+fun main() {
+    val nums = listOf(3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5)
 
+    val result = nums
+        .filter { it % 2 == 0 }  // Оставляем чётные
+        .map { it * it }         // Возводим в квадрат
+        .sortedDescending()      // Сортируем по убыванию
+        .take(3)                 // Берём первые 3 элемента
+
+    println(result) // [64, 36, 16]
+}
 ```
 ![5](screenshots/task5.png)
 
