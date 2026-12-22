@@ -1,0 +1,70 @@
+# code-template
+
+# Практическая работа
+## Тема: Kotlin: Лямбда-выражения
+
+### Задание 1. Базовая лямбда
+
+```kotlin
+val isPositive: (Int) -> Boolean = { it > 0 }
+
+fun main() {
+    println(isPositive(5))   // true
+    println(isPositive(0))   // false
+    println(isPositive(-3))  // false
+}
+```
+![1](screenshots/task1.png)
+
+### Задание 2.
+
+```kotlin
+
+```
+![2](screenshots/task2.png)
+
+### Задание 3.
+
+```kotlin
+
+```
+![3](screenshots/task3.png)
+
+### Задание 4.
+
+```kotlin
+
+```
+![4](screenshots/task4.png)
+
+### Задание 5.
+
+```kotlin
+
+```
+![5](screenshots/task5.png)
+
+### Задание 6.
+
+```kotlin
+
+```
+
+![6](screenshots/task6.png)
+
+### Задание 7.
+
+```kotlin
+
+```
+
+![7](screenshots/task7.png)
+
+### Задание 8.
+
+```kotlin
+
+```
+
+![8](screenshots/task8.png)
+
