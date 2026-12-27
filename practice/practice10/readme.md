@@ -1,7 +1,7 @@
 # Практическая работа
-## Тема: Kotlin:
+## Тема: Kotlin: Generics и коллекции — полное руководство с практикой
 
-### Задание 1.
+### Задание 1. Обобщённый класс Pair
 
 ```kotlin
 class Pair<A, B>(val first: A, val second: B) {
@@ -23,7 +23,7 @@ fun main() {
 ```
 ![1](task1.png)
 
-### Задание 2.
+### Задание 2. Ограничение типа и сортировка
 
 ```kotlin
 fun <T : Comparable<T>> sortedDescending(list: List<T>): List<T> {
@@ -52,7 +52,7 @@ fun main() {
 ```
 ![2](task2.png)
 
-### Задание 3.
+### Задание 3. Ковариантность и out
 
 ```kotlin
 class Repository<out T>(private val items: List<T>) {
@@ -68,7 +68,7 @@ fun main() {
 ```
 ![3](task3.png)
 
-### Задание 4.
+### Задание 4. Reified: фильтрация по типу
 
 ```kotlin
 inline fun <reified T> filterByType(list: List<Any>): List<T> {
