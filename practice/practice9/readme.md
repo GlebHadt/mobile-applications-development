@@ -24,7 +24,7 @@ fun main() {
 }
 
 ```
-![1](screenshots/task14.png)
+![1](screenshots/14.png)
 
 ### Задание 15.
 
@@ -52,7 +52,7 @@ fun main() {
 }
 
 ```
-![2](screenshots/task15.png)
+![2](screenshots/15.png)
 
 ### Задание 16.
 
@@ -77,7 +77,7 @@ fun main() {
 }
 
 ```
-![3](screenshots/task16.png)
+![3](screenshots/16.png)
 
 ### Задание 17.
 
@@ -101,7 +101,7 @@ fun main() {
 }
 
 ```
-![4](screenshots/task17.png)
+![4](screenshots/17.png)
 
 ### Задание 18.
 
@@ -152,7 +152,7 @@ fun main() {
 }
 
 ```
-![5](screenshots/task18.png)
+![5](screenshots/18.png)
 
 ### Задание 19.
 
@@ -183,7 +183,7 @@ fun main() {
 
 ```
 
-![6](screenshots/task19.png)
+![6](screenshots/19.png)
 
 ### Задание 20.
 
@@ -249,5 +249,5 @@ fun main() {
 
 ```
 
-![7](screenshots/task20.png)
+![7](screenshots/20.png)
 
